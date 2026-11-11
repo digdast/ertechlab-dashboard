@@ -56,7 +56,7 @@ PAPERCLIP_ENDPOINTS = [
 ]
 
 PVE_TOKEN_HEADER = "PVEAPIToken=root@pam!dashboard=11ad9290-cbf4-4944-aa5f-523cb6d3773b"
-PVE_HOSTS = ["192.168.0.31", "192.168.0.32", "192.168.0.33", "192.168.0.34"]
+PVE_HOSTS = ["192.168.40.31", "192.168.40.32", "192.168.40.33", "192.168.40.34"]
 
 FALLBACK_NODES = [
     {"name": "k3s-cp-01", "ip": "192.168.0.80", "role": "control-plane,etcd"},
@@ -373,7 +373,7 @@ def get_pve_telemetry():
             continue
 
     if not active_host:
-        active_host = "192.168.0.31"
+        active_host = "192.168.40.31"
 
     try:
         req_nodes = urllib.request.Request(f"https://{active_host}:8006/api2/json/cluster/resources?type=node", headers=headers)
@@ -405,10 +405,10 @@ def get_pve_telemetry():
         nodes_list = []
 
         node_ips = {
-            "pve-01": "192.168.0.31",
-            "pve-02": "192.168.0.32",
-            "pve-03": "192.168.0.33",
-            "pve-04": "192.168.0.34"
+            "pve-01": "192.168.40.31",
+            "pve-02": "192.168.40.32",
+            "pve-03": "192.168.40.33",
+            "pve-04": "192.168.40.34"
         }
 
         for n in sorted(nodes_raw, key=lambda x: x.get("node", "")):
