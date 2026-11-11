@@ -1,6 +1,6 @@
 {
   "title": "ERTECHLab Command Center",
-  "subtitle": "High-Availability 9-Node K3s Cluster & Enterprise Homelab Operations",
+  "subtitle": "High-Availability 10-Node K3s Cluster & Enterprise Homelab Operations",
   "refresh_interval_sec": 15,
   "theme": "midnight-glass",
   "default_layout": "cards",
@@ -99,6 +99,23 @@
         "dns",
         "security",
         "adblock"
+      ]
+    },
+    {
+      "id": "pihole-sync",
+      "name": "Pi-hole & Nebula-Sync Control Center",
+      "category": "networking",
+      "url": "https://pihole-sync.ertechlab.com",
+      "internal_url": "http://192.168.0.80:30101",
+      "health_url": "http://192.168.0.80:30101/healthz",
+      "icon": "refresh-cw",
+      "description": "Real-time Proxmox Guest DNS Auto-Injector & Pi-hole v6 Nebula-Sync Cluster Manager",
+      "tags": [
+        "pihole",
+        "nebula-sync",
+        "dns",
+        "proxmox",
+        "cluster"
       ]
     },
     {
@@ -228,6 +245,22 @@
         "docker",
         "portainer",
         "management"
+      ]
+    },
+    {
+      "id": "pve-00",
+      "name": "pve-00 (Proxmox Node 0)",
+      "category": "infrastructure",
+      "url": "https://pve-00.ertechlab.com",
+      "internal_url": "https://192.168.0.30:8006",
+      "health_url": "https://192.168.0.30:8006",
+      "icon": "hard-drive",
+      "description": "Proxmox VE Hypervisor Host 00",
+      "tags": [
+        "pve",
+        "proxmox",
+        "hypervisor",
+        "node"
       ]
     },
     {
